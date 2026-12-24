@@ -1,0 +1,9 @@
+Job title: ML Engineer
+Responsibilities:
+- Build and deploy machine learning and deep learning models (PyTorch or TensorFlow)
+- Work on computer vision and NLP use cases, including LLMs and prompt engineering
+- Create REST APIs with FastAPI and deploy with Docker on AWS
+- Track experiments and maintain code in Git
+Requirements:
+- Strong Python, NumPy, pandas, scikit-learn
+- Problem solving and teamwork

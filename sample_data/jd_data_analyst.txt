@@ -1,0 +1,10 @@
+Job title: Data Analyst
+Responsibilities:
+- Analyse business data using SQL and Python (pandas, NumPy)
+- Build dashboards in Power BI or Tableau for leadership
+- Apply statistics and hypothesis testing to product experiments
+- Present insights to cross-functional teams
+Requirements:
+- Strong Excel and SQL, data visualisation skills
+- Good communication and problem solving
+- Git and basic machine learning are a plus

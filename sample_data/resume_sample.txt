@@ -1,0 +1,25 @@
+ANANYA RAO
+ananya.rao@email.com | +91 98765 43210 | Bengaluru
+
+PROFILE
+B.Tech (Electronics) final-year student interested in technology and people. Enjoy explaining complex ideas simply.
+
+EDUCATION
+B.Tech, Electronics and Communication Engineering, 2023-2027, CGPA 8.4
+
+PROJECTS
+Smart Attendance System - Built a computer vision model using Python and OpenCV that marks attendance from a classroom photo with 94% accuracy.
+Review Analyser - Used NLP and pandas to analyse 5,000 app reviews and find the top 5 customer complaints; presented findings to a startup founder.
+
+EXPERIENCE
+Campus Ambassador, an online learning platform (Jun-Aug 2025)
+- Promoted courses to 300+ students through WhatsApp groups and seminars
+- Converted 42 students into paid sign-ups, 120% of monthly target
+- Collected feedback and shared weekly reports in Excel
+
+Event Coordinator, College Tech Fest 2025
+- Led a team of 12 volunteers and managed sponsor communication
+
+SKILLS
+Python, SQL, Excel, Machine Learning, Computer Vision, NLP, Git, PowerPoint
+Communication, Presentation, Teamwork, English and Hindi (fluent)
